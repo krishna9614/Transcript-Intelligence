@@ -1,0 +1,7 @@
+primary_theme,meetings,avg_sentiment,avg_negative_pct,avg_actions,avg_decisions,high_risk_meetings
+Incident / outage risk,32,-0.223,0.338,11.062,0.5,31
+Compliance and audit,22,0.554,0.025,7.409,0.182,7
+Engineering delivery,19,0.149,0.145,9.579,0.105,16
+Product feedback / roadmap,19,0.139,0.085,8.632,0.263,13
+Competitive intelligence,4,-0.202,0.268,7.5,0.0,4
+Renewal / account health,4,-0.023,0.09,9.75,0.25,2

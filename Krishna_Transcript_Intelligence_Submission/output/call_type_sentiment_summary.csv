@@ -1,0 +1,4 @@
+call_type,meetings,avg_duration_minutes,avg_participants,avg_sentiment,avg_negative_pct,avg_positive_pct,avg_actions,avg_decisions,high_risk_meetings
+support,73,28.705,3.041,-0.01,0.224,0.214,9.753,0.315,60
+external,19,37.263,3.053,0.408,0.022,0.43,8.474,0.211,7
+internal,8,28.425,3.875,0.329,0.052,0.38,7.375,0.125,6

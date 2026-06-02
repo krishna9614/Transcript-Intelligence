@@ -1,0 +1,59 @@
+{
+  "total_meetings": 100,
+  "themes_identified": 6,
+  "most_common_call_type": "support",
+  "most_common_theme": "Incident / outage risk",
+  "average_sentiment_score": 0.096,
+  "high_risk_meetings": 73,
+  "average_action_items": 9.32,
+  "highest_negative_call_type": {
+    "call_type": "support",
+    "meetings": 73,
+    "avg_duration_minutes": 28.705,
+    "avg_participants": 3.041,
+    "avg_sentiment": -0.01,
+    "avg_negative_pct": 0.224,
+    "avg_positive_pct": 0.214,
+    "avg_actions": 9.753,
+    "avg_decisions": 0.315,
+    "high_risk_meetings": 60
+  },
+  "recommended_focus_areas": [
+    "Prioritize high-risk support/customer-impacting calls.",
+    "Use recurring themes and topics as roadmap and reliability signals.",
+    "Track extracted action items and decisions to improve accountability.",
+    "Add embeddings/LLMs later for semantic discovery and nuanced labeling."
+  ],
+  "stakeholder_insights": [
+    {
+      "stakeholder": "Support Leadership",
+      "insight": "High-risk transcript monitoring",
+      "why_it_matters": "73 meetings were flagged as high risk. These calls should feed escalation and incident review workflows.",
+      "how_to_use": "Route high-risk support calls into weekly incident/account risk review."
+    },
+    {
+      "stakeholder": "Product Management",
+      "insight": "Theme and topic demand signals",
+      "why_it_matters": "The most frequent theme was 'Incident / outage risk', indicating repeated demand or operational attention.",
+      "how_to_use": "Use theme_summary.csv and top_topics.csv for roadmap and prioritization discussions."
+    },
+    {
+      "stakeholder": "Engineering / CS",
+      "insight": "Action item ownership",
+      "why_it_matters": "932 action candidates were extracted, reducing follow-up loss after meetings.",
+      "how_to_use": "Track action_items.csv by owner, meeting type, and risk level."
+    },
+    {
+      "stakeholder": "Program / Engineering Leads",
+      "insight": "Decision history",
+      "why_it_matters": "28 decision candidates were extracted to preserve why choices were made.",
+      "how_to_use": "Use decisions.csv as a searchable decision log."
+    },
+    {
+      "stakeholder": "People / Sales / Support Managers",
+      "insight": "Speaker-level analytics",
+      "why_it_matters": "311 speaker-meeting records show participation and sentiment balance.",
+      "how_to_use": "Review speaker_analysis.csv for meeting dynamics and customer tone."
+    }
+  ]
+}
